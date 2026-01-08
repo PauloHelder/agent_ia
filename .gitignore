@@ -1,0 +1,53 @@
+# .gitignore for Docker deployment
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Environment variables
+.env
+.env.local
+
+# Database (generated at runtime)
+db/
+
+# Logs
+*.log
+server_log.txt
+server_8083.log
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Docker volumes (if using local volumes)
+# base/  # Uncomment if you don't want to track uploaded files
+
+# Test files
+test_*.py
+trigger_rebuild.py

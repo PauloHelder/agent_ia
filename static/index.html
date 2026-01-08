@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agent IA - Knowledge Assistant</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="sidebar">
+        <h2>Base de Conhecimento</h2>
+        
+        <div class="file-uploader" id="drop-zone">
+            <p>Clique ou arraste arquivos PDF aqui</p>
+            <input type="file" id="file-input" accept=".pdf" hidden>
+        </div>
+
+        <div class="file-list" id="file-list">
+            <!-- Files will be populated here -->
+        </div>
+
+        <button id="btn-rebuild" class="btn-rebuild">
+            Recriar Banco de Dados
+        </button>
+    </div>
+
+    <div class="chat-container">
+        <div class="chat-header">
+            <h1>Chat Assistente</h1>
+        </div>
+        
+        <div class="messages" id="messages-container">
+            <div class="message bot">
+                Olá! Eu sou seu assistente IA. Pergunte-me qualquer coisa sobre sua base de documentos.
+                <br><br>
+                <i>Nota: O histórico de chat será limpo ao atualizar a página.</i>
+            </div>
+        </div>
+
+        <div class="input-area">
+            <form id="chat-form" class="input-container">
+                <input type="text" id="user-input" placeholder="Digite sua pergunta..." autocomplete="off">
+                <button type="submit" class="btn-send">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
